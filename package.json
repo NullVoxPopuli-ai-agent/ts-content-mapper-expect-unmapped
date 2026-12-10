@@ -1,0 +1,14 @@
+{
+  "name": "ts-content-mapper-expect-unmapped",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p . --runExternalCode",
+    "check:off": "tsc -p tsconfig.unused-locals-off.json --runExternalCode"
+  },
+  "dependencies": {
+    "foo-mapper": "file:./foo-mapper",
+    "typescript": "7.2.0-dev.20261210.1",
+    "vscode-jsonrpc": "^9.0.0"
+  }
+}

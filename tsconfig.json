@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "noUnusedLocals": true,
+    "noEmit": true
+  },
+  "include": ["src"],
+  "contentMappers": [{ "package": "foo-mapper", "extensions": [".foo"] }]
+}
